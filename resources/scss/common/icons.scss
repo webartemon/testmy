@@ -1,0 +1,196 @@
+.icons {
+  display: inline-block;
+  mask-size: contain !important;
+  background-color: black;
+  width: 24px;
+  height: 24px;
+
+  &.icon-arrow-top {
+    mask: url('/images/icons/arrow-top.svg') no-repeat center;
+  }
+
+  &.icon-share {
+    mask: url('/images/icons/share.svg') no-repeat center;
+  }
+
+  &.icon-play {
+    mask: url('/images/icons/play.svg') no-repeat center;
+  }
+
+  &.icon-pause {
+    mask: url('/images/icons/pause.svg') no-repeat center;
+  }
+
+  &.icon-burger {
+    mask: url('/images/icons/burger-menu.svg') no-repeat center;
+  }
+
+  &.icon-download {
+    mask: url('/images/icons/download.svg') no-repeat center;
+  }
+
+  &.icon-eye {
+    mask: url('/images/icons/eye.svg') no-repeat center;
+  }
+
+  &.icon-calender {
+    mask: url('/images/icons/calender.svg') no-repeat center;
+  }
+
+  &.icon-clock {
+    mask: url('/images/icons/clock.svg') no-repeat center;
+  }
+
+  &.icon-bitrate {
+    mask: url('/images/icons/bitrate.svg') no-repeat center;
+  }
+
+  &.icon-search {
+    mask: url('/images/icons/search.svg') no-repeat center;
+  }
+
+  &.icon-facebook {
+    mask: url('/images/icons/facebook.svg') no-repeat center;
+  }
+
+  &.icon-facebook-f {
+    mask: url('/images/icons/facebook-f.svg') no-repeat center;
+  }
+
+  &.icon-telegram {
+    mask: url('/images/icons/telegram.svg') no-repeat center;
+  }
+
+  &.icon-viber {
+    mask: url('/images/icons/viber.svg') no-repeat center;
+  }
+
+  &.icon-whatsapp {
+    mask: url('/images/icons/whatsapp.svg') no-repeat center;
+  }
+
+  &.icon-twitter-x {
+    mask: url('/images/icons/twitter-x.svg') no-repeat center;
+  }
+
+  &.icon-share {
+    mask: url('/images/icons/share.svg') no-repeat center;
+  }
+
+  &.icon-music {
+    mask: url('/images/icons/music.svg') no-repeat center;
+  }
+
+  &.icon-heart {
+    mask: url('/images/icons/heart.svg') no-repeat center;
+  }
+
+  &.icon-plus {
+    mask: url('/images/icons/plus.svg') no-repeat center;
+  }
+
+  &.icon-arrow-down {
+    mask: url('/images/icons/arrow-down.svg') no-repeat center;
+  }
+
+  &.icon-minus {
+    mask: url('/images/icons/minus.svg') no-repeat center;
+  }
+
+  &.ellipses-horizontal {
+    mask: url('/images/icons/ellipses-horizontal.svg') no-repeat center;
+  }
+
+  &.icon-volume {
+    mask: url('/images/icons/volume.svg') no-repeat center;
+  }
+
+  &.icon-airplay {
+    mask: url('/images/icons/airplay.svg') no-repeat center;
+  }
+
+  &.icon-mobile {
+    mask: url('/images/icons/mobile.svg') no-repeat center;
+  }
+
+  &.icon-info-circle {
+    mask: url('/images/icons/info-circle.svg') no-repeat center;
+  }
+
+  &.icon-arrow-right {
+    mask: url('/images/icons/arrow-right.svg') no-repeat center;
+  }
+
+  &.icon-arrow-left {
+    mask: url('/images/icons/arrow-right.svg') no-repeat center;
+    transform: rotate(180deg);
+  }
+
+  &.icon-ok {
+    mask: url('/images/icons/ok.svg') no-repeat center;
+  }
+
+  &.icon-abuse {
+    mask: url('/images/icons/abuse.svg') no-repeat center;
+  }
+
+  &.icon-exclamation {
+    mask: url('/images/icons/exclamation.svg') no-repeat center;
+  }
+
+  &.icon-prev {
+    mask: url('/images/icons/prev.svg') no-repeat center;
+  }
+
+  &.icon-next {
+    mask: url('/images/icons/next.svg') no-repeat center;
+  }
+
+  &.icon-close {
+    mask: url('/images/icons/close.svg') no-repeat center;
+  }
+
+  &.icon-logout-sign {
+    mask: url('/images/icons/logout-sign.svg') no-repeat center;
+  }
+
+  &.icon-user {
+    mask: url('/images/icons/user.svg') no-repeat center;
+  }
+
+  &.icon-warning {
+    mask: url('/images/icons/warning.svg') no-repeat center;
+  }
+
+  &.icon-calendar {
+    mask: url('/images/icons/calendar.svg') no-repeat center;
+  }
+
+  &.icon-check {
+    mask: url('/images/icons/check.svg') no-repeat center;
+  }
+
+  &.icon-info {
+    mask: url('/images/icons/info.svg') no-repeat center;
+  }
+
+  &.icon-size {
+    mask: url('/images/icons/size.svg') no-repeat center;
+  }
+
+  &.icon-microphone {
+    mask: url('/images/icons/microphone.svg') no-repeat center;
+  }
+
+  &.icon-sidebar-menu {
+    mask: url('/images/icons/sidebar-menu.svg') no-repeat center;
+  }
+
+  &.icon-fire {
+    mask: url('/images/icons/fire.svg') no-repeat center;
+  }
+
+  &.icon-headphone {
+    mask: url('/images/icons/headphone.svg') no-repeat center;
+  }
+}

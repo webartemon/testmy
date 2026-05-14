@@ -1,0 +1,58 @@
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    font-family: sans-serif;
+    margin: 30px 0;
+    flex-wrap: wrap;
+
+    a, span.dots {
+        padding: 10px 16px;
+        border-radius: 8px;
+        text-decoration: none;
+        background: white;
+        color: #333;
+        border: 1px solid #ececec;
+        transition: all 0.3s ease;
+        font-size: 14px;
+    }
+
+    a {
+        &:hover {
+            background: #ff6363;
+            color: white;
+        }
+
+        &.active {
+            background: #ff6363;
+            color: white;
+            cursor: default;
+        }
+    }
+
+    .prev, .next {
+
+        .icons {
+            display: flex;
+            align-items: center;
+            width: 15px;
+            height: 16px;
+            background-color: #5d5d5d;
+        }
+
+        @media (max-width: 550px) {
+            display: none;
+        }
+    }
+
+    .dots {
+        pointer-events: none;
+        background: transparent;
+        box-shadow: none;
+    }
+
+    .disabled {
+        pointer-events: none;
+    }
+}

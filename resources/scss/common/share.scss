@@ -1,0 +1,51 @@
+#social-buttons {
+    display: flex;
+    gap: 5px;
+    position: relative;
+    justify-content: center;
+
+    a {
+        display: flex;
+        align-items: center;
+        border: 1px solid rgba(148, 163, 184, 0.6);
+        padding: 6px;
+        border-radius: 7px;
+
+        .icons {
+            width: 21px;
+            height: 21px;
+
+            &.icon-viber {
+                background-color: #975cff;
+            }
+
+            &.icon-facebook-f {
+                background-color: #3f51b5;
+            }
+
+            &.icon-whatsapp {
+                background-color: #33a138;
+            }
+
+            &.icon-telegram {
+                background-color: #2888d5;
+            }
+
+            &.icon-share {
+                background-color: #3f51b5;
+            }
+            &.icon-twitter-x {
+                background-color: #94b4c3;
+            }
+        }
+
+        &:hover {
+            transition: all 0.2s;
+            transform: scale(1.07);
+        }
+    }
+
+    .social-button {
+        display: flex;
+    }
+}

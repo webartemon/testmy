@@ -1,0 +1,54 @@
+.breadcrumbs {
+  color: rgb(131 131 131);
+  font-size: 11px;
+  font-weight: 400;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+
+  ul {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    flex-wrap: nowrap;
+    display: flex;
+    gap: 5px;
+    justify-content: flex-start;
+    flex-direction: row;
+    padding: 0px 7px;
+    margin: 0;
+
+  }
+
+  .icon-forward-arrow {
+    font-size: 18px;
+  }
+
+  li {
+    display: flex;
+    align-items: center;
+    color: rgb(103 103 103);
+    font-size: 13px;
+
+    span {
+      color: #4d4d4d;
+    }
+  }
+
+  a {
+    text-decoration: none;
+    color: rgb(0 0 0);
+    transition: color 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+
+    .icon-home {
+      background-color: #1676e4;
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+    }
+  }
+}

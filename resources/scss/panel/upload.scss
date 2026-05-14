@@ -1,0 +1,22 @@
+.upload-info {
+    #stop-btn {
+        display: none;
+    }
+
+    #status {
+        margin-top: 10px;
+        margin-bottom: 4px;
+        font-weight: bold;
+    }
+
+    #error-list {
+        color: red;
+        margin-top: 10px;
+    }
+    #progress-text {
+        margin-bottom: 7px;
+    }
+    .upload-status {
+        display: none;
+    }
+}

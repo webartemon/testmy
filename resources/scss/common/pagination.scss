@@ -1,0 +1,108 @@
+.pagination-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 8px;
+  margin-bottom: 25px;
+
+  .pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    font-family: sans-serif;
+    flex-wrap: wrap;
+    padding-top: 7px;
+
+    a, span.dots {
+      padding: 10px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      font-size: 14px;
+      border: 1px solid;
+      border-color: rgb(195 195 195);
+      background: #ffffff;
+      color: #000000;
+    }
+
+    span {
+      &.active {
+        color: var(--accent);
+        border-color: var(--accent);
+        background: var(--accent-l);
+        cursor: default;
+      }
+    }
+    a {
+      @media (min-width: 860px) {
+        &:hover {
+          color: var(--accent);
+          border-color: var(--accent);
+          background: var(--accent-l);
+        }
+      }
+
+      &.active {
+        color: var(--accent);
+        border-color: var(--accent);
+        background: var(--accent-l);
+        pointer-events: none;
+      }
+    }
+
+
+    .dots {
+      pointer-events: none;
+      background: transparent;
+      box-shadow: none;
+    }
+
+    .disabled {
+      pointer-events: none;
+    }
+  }
+
+  .prev, .next {
+    padding: 10px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.6));
+    border-color: rgba(255, 255, 255, 0.45);
+    color: #0f1226;
+    transition: all 0.3s ease;
+    font-size: 14px;
+
+    .icons {
+      display: flex;
+      align-items: center;
+      width: 15px;
+      height: 16px;
+      background-color: #5d5d5d;
+    }
+
+    @media (max-width: 550px) {
+      display: none;
+    }
+
+    @media (min-width: 860px) {
+      &:hover {
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        border-color: rgba(255, 255, 255, 0.45);
+
+        .icons {
+          background-color: var(--accent);
+        }
+      }
+    }
+
+    &.disabled {
+      pointer-events: none;
+      background: #f3f3f3;
+    }
+  }
+
+  @media (max-width: 860px) {
+    justify-content: center;
+  }
+}
